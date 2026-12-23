@@ -19,7 +19,7 @@ class ApiService {
     const defined = String.fromEnvironment('API_BASE_URL', defaultValue: '');
     if (defined.isNotEmpty) return defined;
 
-    return 'http://13.234.213.224:3001/api/v1';
+    return 'https://washbee-api.duckdns.org/api/v1';
   }
 
   factory ApiService() => _instance;
